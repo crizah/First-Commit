@@ -39,7 +39,12 @@ Before you begin, ensure you have the following software installed:
    ```bash
    npm install
    ```
-5. **Start** the project on your local server:
+5. **Build** the project if needed (if .next directory not present, if present proceed to step 6):
+  ```bash
+  npm run build
+  npm start
+  ```
+6. **Start** the project on your local server:
    ```bash
    npm start
    ```
